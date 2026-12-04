@@ -34,6 +34,22 @@ U-Net, en iyi baz çizgiye göre ortalama mutlak hatayı **%45** azaltıyor.
 
 Yakın nesnelerde hata 1 metrenin altında. Uzaklık arttıkça hata hızla büyüyor, çünkü uzak nesneler fotoğrafta çok az piksel kaplıyor.
 
+### Örnek tahminler (en iyi, orta ve en kötü test fotoğrafı)
+
+![Örnek tahminler](gorseller/ornek_tahminler.png)
+
+Fotoğraf başına MAE: en iyi **1,57 m**, ortanca **2,91 m**, en kötü **6,61 m**.
+
+### Eğitim süreci
+
+![Eğitim süreci](gorseller/egitim_sureci.png)
+
+### 3B nokta bulutu
+
+Tahmin edilen mesafe haritası, kamera parametreleriyle 3B uzaya geri izdüşürüldü ve gerçek LiDAR ölçümüyle karşılaştırıldı.
+
+![3B nokta bulutu](gorseller/nokta_bulutu_3b.png)
+
 ---
 
 ## 🗂️ Veri
@@ -60,7 +76,9 @@ Yakın nesnelerde hata 1 metrenin altında. Uzaklık arttıkça hata hızla büy
 
 | Dosya | İçerik |
 |---|---|
-| `KITTI_derinlik_tahmini_projesi.ipynb` | Colab not defteri: veri indirme → bölme → baz çizgiler → eğitim → test → örnek çıktılar → 3B nokta bulutu |
+| `KITTI_derinlik_tahmini_projesi.ipynb` | Açıklamalı, adım adım Colab not defteri: veri indirme → bölme → baz çizgiler → eğitim → test → örnek çıktılar → 3B nokta bulutu |
+| `colab_calismasi_ciktili.ipynb` | Colab'da T4 GPU ile çalıştırılmış hali, tüm çıktı ve grafikleriyle |
+| `gorseller/` | Eğitim grafiği, örnek tahminler, 3B nokta bulutu |
 | `rapor/Proje_Raporu.pdf` | Proje raporu |
 | `rapor/Sunum.pdf` | Sunum |
 
